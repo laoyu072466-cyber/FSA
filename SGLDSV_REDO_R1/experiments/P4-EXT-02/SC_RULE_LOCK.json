@@ -1,0 +1,75 @@
+{
+  "time": "2026-11-30T21:12:02+08:00",
+  "formula": "alpha*minmax(candidate_score)+(1-alpha)*minmax(candidate_answer_count/valid_group_size)",
+  "normalization": "independent in each evaluated group; constant -> 0; all original scores higher is better",
+  "grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "selection": "one shared alpha per method and source domain; official DEV R9 Best8; average real sources equally; within 1e-15 of maximum choose smaller alpha; GSM transfers unchanged to SVAMP",
+  "outcome": "all highest-scoring candidates receive equal probability; labels used only for final correctness, never grouping",
+  "unparsed": "unique keyed by original problem ID and candidate ID",
+  "SC_only": "highest vote count; among modal candidates choose minimum candidate ID",
+  "alpha1": "native candidate rule",
+  "alpha0": "modal candidates tie-averaged; may differ from SC-only",
+  "sources": [
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/r1code/hsrm_sc_supplement.py",
+      "sha256": "2bc6f7b8a3f2f6053feeb7ad5312f38598e637355013c7d50526d5381ef02071",
+      "bytes": 11106
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/r1code/clue_sc_supplement.py",
+      "sha256": "df314c237790722071ac4fe2ae637b48ba0e36ddad23ad1ae161316c72bde57b",
+      "bytes": 14881
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/r1code/cl_ldsv_p1_test_eval.py",
+      "sha256": "426cb2497ad5db651f9649cb999a6e7d14f91cecd660cdfd13a5e01cb2efce4b",
+      "bytes": 19377
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO/vfrm/sc_grouping.py",
+      "sha256": "376484b550813abba2d452c53be1533b85dc29a649d50a5b7ff48d76c19a0293",
+      "bytes": 1570
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/manifests/HSRM_SC_SUPPLEMENT/alpha_selection_frozen.json",
+      "sha256": "d4e61e72f7bb705f92b32765e000b679c6371438843ac74818407c693dc92485",
+      "bytes": 5102
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/manifests/CLUE_SC_SUPPLEMENT/alpha_selection_frozen.json",
+      "sha256": "2c3ec7ef7cc5c28890360ef80b5649a16070ae72f2fc3097ba64ce76bb990446",
+      "bytes": 2759
+    }
+  ],
+  "groups": {
+    "path": "/root/autodl-tmp/SGLDSV_REDO_R1/manifests/r9_e8_validation_subsets_seed2024.json",
+    "sha256": "a925ff9311e28cf10407ccfb35a8c0bfd982a082a8a124330910707047b33946",
+    "bytes": 2940259
+  },
+  "prior_clean": {
+    "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-EXT-01/COMPLETE.json",
+    "sha256": "22607c7769c7384446305c4b3957946074c5b9ae66575df68b6bd464b64d3176",
+    "bytes": 650
+  },
+  "original_replay": 24,
+  "synthetic_checks": 864,
+  "cpu": "25 CPU quota, 90 GiB; one numerical thread; CPU only",
+  "budget": {
+    "time_s": 1800,
+    "bytes": 1073741824,
+    "forecast_time_s": 720,
+    "forecast_bytes": 272629760
+  }
+}

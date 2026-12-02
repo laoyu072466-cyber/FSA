@@ -1,0 +1,94 @@
+{
+  "task": "P4-MECH-08-C v43",
+  "authorization": "User authorized C0–C1 after the CPU-only protocol review.",
+  "attachment_sha256": "770671bdd7fe44ecbf624cbee8527ae6cb20eff3dd2c382fd92020d440512d31",
+  "parent_seals": {
+    "P4-MECH-08": "800a09d99d6ee62eaab5d5526ea8b46743ef34ab9314fc0a7837df6882343213",
+    "P4-MECH-08-R": "92489bda376f0a90c2c222aea3f079471534aa5f134faff86a4316d9dfe58ba3"
+  },
+  "original_modules": {
+    "p408_io.py": "da566b043c405fef64082a178815e82b3d9afc3631d374a45070b9c804158237",
+    "p408_fit.py": "775e33c755d6c2b03548701340ac8a8a3020cd667c2eca1369dd9e107bc0e12e",
+    "p408_score.py": "70e2e0ba91469e0ef2fb45e77172e141ad7691bf8728fd11d4d436b50d98785a",
+    "p408_verify.py": "c5d4c1af5f8692917322cd833b0c888a03cd582785e0ee6ff05c1ba8d531e680",
+    "p408_extract.py": "9a945d5af80e3fe033a9e0ed3b2fbee67c8348176eab077b17940d11dddd7699",
+    "p408_assets.py": "8406fc26f1d73d194d01bd5e2b7ef097ab0282c0dd4fe22d6f645e8605106e7b"
+  },
+  "inherited_code": {
+    "P4-MECH-01/p4_core.py": "68f2cf7f85d12ff1eb237617f1ec1d941031902b34fa12db28f677fb4b13d238",
+    "P4-MECH-03/REPLAY/auc57.so": "e4f862f9734f5a0c7bf24e768faebe3848accb410db5ab71a342160c6c271af5"
+  },
+  "data": "QM7 block28 Task25 Full MS LEARNED, seven splits, fixed archived candidates and R9",
+  "source_parent_protocol": "55eee168eacbe44206ce9f7c1ef42ec1151e84704874a0d4e14641148fece0c5",
+  "compression": {
+    "mean": "p*a",
+    "S0": "a*sqrt(p*(1-p))",
+    "L0": "logaddexp(log1p(-p),log(p)+a) for 0<p<1; p=0:0, p=1:a",
+    "temperature": 1,
+    "dtype": "float64, historical TRAIN normalization to FP32",
+    "atol": 1e-10,
+    "rtol": 1e-10,
+    "variance": "population, zero epsilon"
+  },
+  "fit": {
+    "method": "original p408_fit.fit_cell loop, redirect output only",
+    "rho": [
+      32,
+      186,
+      1
+    ],
+    "params": 6325,
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "domains": [
+      "gsm8k",
+      "math"
+    ],
+    "operators": [
+      "S0",
+      "L0"
+    ],
+    "max_new_heads": 12,
+    "target_streams": 18,
+    "init": "archived original per domain and seed",
+    "batch_pairs": 32,
+    "loss": "softplus(-signed pair margin)",
+    "adamw_lr": 0.001,
+    "adamw_wd": 0.0001,
+    "clip": 1,
+    "epochs": 5,
+    "patience": 2,
+    "standardization_floor": 1e-06,
+    "selection": "earliest highest strictly ordered DEV Pair-Macro in epochs 1..5"
+  },
+  "bootstrap": {
+    "repetitions": 10000,
+    "unit": "original question; shared weights for seeds and arms",
+    "pcg64": {
+      "GSM8K_FIXED": 102025,
+      "SVAMP_OOD": 202025,
+      "MATH_FIXED": 302025
+    },
+    "primary": "S0 - S and L0 - L for strict Pair-Macro × 3 pools, m=6 Bonferroni [.025/6,1-.025/6]",
+    "auxiliary": "tie-expected Best on fixed R9 and pooled half-tie AUROC; nominal percentile 95% intervals",
+    "seed_average": "equal after seedwise metrics",
+    "noninferior": "lo > -1pp",
+    "practical_loss": "hi < -1pp",
+    "approx_equivalence": "lo >= -1pp and hi <= 1pp",
+    "practical_advantage": "lo > 1pp"
+  },
+  "prediction": "S0-S and L0-L each have a negative point estimate in at least one pool; no ordering of their losses assumed.",
+  "budget": {
+    "cpu_only": true,
+    "gpu_seconds": 0,
+    "raw_hidden_reads": 0,
+    "front_computations": 0,
+    "serial_one_thread": true,
+    "wall_seconds": 600,
+    "new_output_bytes": 1073741824,
+    "stop_on_failure": true
+  }
+}

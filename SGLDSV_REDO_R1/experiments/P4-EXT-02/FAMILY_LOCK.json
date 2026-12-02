@@ -1,0 +1,168 @@
+{
+  "time": "2026-11-30T21:12:04+08:00",
+  "primary": [
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "FSA96"
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "Majority"
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "P96+SC"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "FSA96"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "Majority"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "P96+SC"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "FSA96"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "Majority"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "P96+SC"
+    }
+  ],
+  "external": [
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "E__QM+SC"
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "CL__QM+SC"
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "CA__QM+SC"
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "HS__QM+SC"
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "LiLaVe__QM+SC"
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "SG28__QM+SC"
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "left": "FSA96+SC",
+      "right": "SG21__QM+SC"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "E__QM+SC"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "CL__QM+SC"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "CA__QM+SC"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "HS__QM+SC"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "LiLaVe__QM+SC"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "SG28__QM+SC"
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "left": "FSA96+SC",
+      "right": "SG21__QM+SC"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "E__QM+SC"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "CL__QM+SC"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "CA__QM+SC"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "HS__QM+SC"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "LiLaVe__QM+SC"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "SG28__QM+SC"
+    },
+    {
+      "pool": "MATH_FIXED",
+      "left": "FSA96+SC",
+      "right": "SG21__QM+SC"
+    }
+  ],
+  "m_ext": 21,
+  "m_primary": 9,
+  "reps": 100000,
+  "aux_reps": 10000,
+  "seeds": {
+    "GSM8K_FIXED": 102025,
+    "SVAMP_OOD": 202025,
+    "MATH_FIXED": 302025
+  },
+  "alias": "OH exact native equivalent to HS; historical CLUE=OC, distinct from CL and CA; no other replicates in qualified list",
+  "RM": "separate pointwise family"
+}

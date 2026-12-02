@@ -1,0 +1,30 @@
+{
+  "locked": "2026-11-30T17:24:08+08:00",
+  "task_sha256": "98a6db9ce9f98e93eab0f27c8f3b0df5d098180cdf9565c79725e1c7c79a775c",
+  "source_domain": "MATH",
+  "cpu_only": true,
+  "arms": [
+    "P",
+    "T",
+    "L",
+    "MC",
+    "FSA"
+  ],
+  "sources": [
+    42,
+    123,
+    456
+  ],
+  "gradient_batch": 8,
+  "epochs": 20,
+  "updates_per_fit": 3560,
+  "seed": 302025,
+  "replicates": 10000,
+  "primary_family": 5,
+  "percentiles": [
+    0.005,
+    0.995
+  ],
+  "weak_prediction": "FSA minus P point estimate positive; low confidence",
+  "disk_ceiling_bytes": 1073741824
+}

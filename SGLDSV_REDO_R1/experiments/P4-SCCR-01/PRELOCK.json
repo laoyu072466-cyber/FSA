@@ -1,0 +1,48 @@
+{
+  "scope": "G0_ONLY",
+  "task": "P4-SCCR-01 v51",
+  "authorization": [
+    "先批准全流程，CPU 墙钟不设预算，保留0.5核/2GiB和1GiB新产物",
+    "随后因MATH整题混合标签筛选，负责人明确：完成 G0 后停止，先审阅构组证据"
+  ],
+  "optim_steps": 0,
+  "test_model_scoring": false,
+  "wall_cap_s": null,
+  "parent_manifests": {
+    "P4-MECH-08": "800a09d99d6ee62eaab5d5526ea8b46743ef34ab9314fc0a7837df6882343213",
+    "P4-MECH-08-R": "92489bda376f0a90c2c222aea3f079471534aa5f134faff86a4316d9dfe58ba3",
+    "P4-MECH-08-C": "7b351d1d7a91d7ca41796762f5e85c3f2cecf82b40b72ba255fd578d57e56eb4",
+    "P4-FDR-01": "dc770bc4fd8979662174b8bac6d27f62c8f57e62d074b6c406b784c0c236adc7"
+  },
+  "backbone": {
+    "repo": "Qwen/Qwen2.5-Math-7B",
+    "revision": "b101308fe89651ea5ce025f25317fea6fc07e96e",
+    "block": 28,
+    "hook_index": 27,
+    "width": 3584
+  },
+  "task_sha": "7aeee935978739985619a44915113b24440317d5ed60e702e7272d760e22a472",
+  "test_r9_sha": "be1240890b16be0be7d7ef64d6bb7036e54d5fa5a22e0e34aaa030daf17a62b8",
+  "dev_r9_sha": "a925ff9311e28cf10407ccfb35a8c0bfd982a082a8a124330910707047b33946",
+  "nums": {
+    "fp64_atol": 1e-10,
+    "fp64_rtol": 1e-10,
+    "fp32_mlp_atol": 2e-05,
+    "fp32_mlp_rtol": 2e-05,
+    "algebra_seed": 51017,
+    "scale_floor": 1e-06,
+    "ridge_lambda": 0.0001
+  },
+  "groups": "UTF-8 SHA256 SCCR-v51|domain|question_id|g|candidate_id; gsm8k/math in lowercase, archived question string, integer g, integer local candidate ID decimal. Hash sort and take min(8,n), numeric ID sort. n<8 one group, else eight. No labels.",
+  "donor": "Group ID fixes one source TRAIN question via unsigned big-endian SHA256(SCCR-v51-DQ|source_domain|pool|target_q|ordinal|K) modulo integer-ID sorted eligible questions (source length>=K-2); cycle past same numeric ID or same full prompt SHA. For that source q choose first K-2 candidate IDs by SHA256(SCCR-v51-DC|source_domain|pool|target_q|ordinal|K|source_q|candidate_id). Match archived generation configuration at run level. No labels or scores.",
+  "retention": "Separate after group and donor seal. Never re-create official pools from gold. Audit fixed membership raw/final/canonical by question-text and response multiplicity, report already retained vs removed raw and format-defined correctness strata. Literal-only markers #### for GSM/SVAMP and boxed brace for MATH; no inferred eligibility rule. No label input to R9 or donors.",
+  "compute": "One full TRAIN objective/gradient per arm, domain and frontend (24 zero-update measurements), all question-group-pair normalized. CPU FP64 R/Q, CPU FP32 native MLP. Actual optimization, DEV/TEST model scoring disallowed.",
+  "G1_G2_scope": "held by researcher; future v51 reference only: 9 Best and 6 separate mechanism contrasts, bootstrap 10000, per-pool seeds 102025/202025/302025, controller has no fit or TEST scoring stage",
+  "budget": {
+    "cpu": 0.5,
+    "memory_bytes": 2147483648,
+    "new_output_bytes": 1073741824,
+    "raw_hidden_bytes": 0,
+    "gpu": 0
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "status": "SEALED_BEFORE_H0",
+  "time": "2026-11-30T20:40:47+08:00",
+  "files": [
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/PRERISK/GSM8K_FIXED.npz",
+      "sha256": "d608a239287ef2f7282d4c0c6cf1e5a81b4718382f390da93524403608d1f92a",
+      "bytes": 35311309
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/LISTS/GSM8K_FIXED.npz",
+      "sha256": "07656b86068af122c26fe61564ac8095841e35d19b1ef0cd1b90eff330e61bc7",
+      "bytes": 52819
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/PRERISK/SVAMP_OOD.npz",
+      "sha256": "3d19968a46a039e96a25a3f32c05740ef841767d8a5b63f5889d2cf962b81740",
+      "bytes": 27441375
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/LISTS/SVAMP_OOD.npz",
+      "sha256": "58476b57350c06e7dbb4b8b0a08d49af587f8d631095f42192236cbc863975ed",
+      "bytes": 42918
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/PRERISK/MATH_FIXED.npz",
+      "sha256": "06b252fa73a0cf4fec0ef83f8ed3af7dd58c7a0280af8c2031059d8543801066",
+      "bytes": 8241526
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/LISTS/MATH_FIXED.npz",
+      "sha256": "d7f8d69ad58f165cc5b5692ace24c53f0179f748c1e6064fb7a51ad772210b62",
+      "bytes": 18880
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/CODE_LOCK.json",
+      "sha256": "07a58f2a370b10b4a266ff10271aa070987ea7b0c4afcb0d27c5250cc8c8bd9d",
+      "bytes": 1275
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/PLAN.json",
+      "sha256": "d6c35343ae89ad8e3f7763805dc735d285a0beccd2795560234f86097c2b1906",
+      "bytes": 2531
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/RISK_LISTS.csv",
+      "sha256": "9217d3d1ee1f65d1f998eb05177e0e14f2b87b33de30f4a5d5df417c652c7eec",
+      "bytes": 90928
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/RISK_DISCRIMINATION.csv",
+      "sha256": "e22c4832456256ee2f7d9db1901121c95c8d86f7688191c90401cc794d7e3775",
+      "bytes": 1806
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/LINEAGE.csv",
+      "sha256": "b1894db3fb122fe2fc5d24617b16042bb16fc1d3a7af1cce81a01788683ca771",
+      "bytes": 5764
+    },
+    {
+      "path": "/root/autodl-tmp/SGLDSV_REDO_R1/experiments/P4-BRIDGE-01/ASSETS.json",
+      "sha256": "1d72b6c2c187ad99431bb30f2e18230b774d18ccdf68d62aef80cb8debd61e79",
+      "bytes": 15179
+    }
+  ],
+  "ordered_id_sha256": {
+    "GSM8K_FIXED/P/R_mask": "216c20fcac45f06c03698e7d668ca819ba396fd44ad1b7e4db91e61a42b34a5d",
+    "GSM8K_FIXED/P/D_mask": "16d69c7e4ce58bd528c4e4c8e551ff9619d2da2d70b1b316ba63bf3afa764e85",
+    "GSM8K_FIXED/FSA/R_mask": "d4766a811dc5280a710cc86b32190df129b7e4cfe44784f672128567a9c23327",
+    "GSM8K_FIXED/FSA/D_mask": "16d69c7e4ce58bd528c4e4c8e551ff9619d2da2d70b1b316ba63bf3afa764e85",
+    "SVAMP_OOD/P/R_mask": "33bbbb41922c7b87a7131cb62e58fc75ea5ac4289f25c6b5e0758682db2123a3",
+    "SVAMP_OOD/P/D_mask": "abed5d71024dc15ffdce9ea8fa60dee3694637c2ea5d944411c96f8464e62003",
+    "SVAMP_OOD/FSA/R_mask": "43daea423a216bb50ac924f66897704bf90eef28e6e6ceed77968ad9817b79e5",
+    "SVAMP_OOD/FSA/D_mask": "abed5d71024dc15ffdce9ea8fa60dee3694637c2ea5d944411c96f8464e62003",
+    "MATH_FIXED/P/R_mask": "021b4d0545a181a959c0530b8ad093b147db5483fae32248c5477bcab12aa88a",
+    "MATH_FIXED/P/D_mask": "c70d22859d4527e6f2b69b4f56f653379437a216c5b5f02a83cb7b3b0086bd5e",
+    "MATH_FIXED/FSA/R_mask": "7a754d478614e1e5ded4ca95d46e799eeffc8800b7ba4bc450254d24d87241c8",
+    "MATH_FIXED/FSA/D_mask": "c70d22859d4527e6f2b69b4f56f653379437a216c5b5f02a83cb7b3b0086bd5e"
+  },
+  "obs_target_H0": 0,
+  "elapsed_s": 6.119040049612522
+}

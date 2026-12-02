@@ -1,0 +1,5225 @@
+{
+  "status": "SEALED_BEFORE_NEW_CONTRASTS",
+  "time": "2026-11-30T20:11:08+08:00",
+  "count": 107,
+  "members": [
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CA__LB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CA__LM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CA__QB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CA__QM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__LB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__LM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__Q15",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__QB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__QM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "DeepSeek",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Eurus",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Flux15",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Flux7",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "FsfairX",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HMR",
+      "sources": [
+        "group"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Intern",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LiLaVe__LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LiLaVe__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LiLaVe__QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LiLaVe__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Mistral",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "OC__Q15",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "OC__QM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "OH__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "QwenPRM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW21__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW21__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW28__LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW28__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW28__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Skywork",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WRF",
+      "sources": [
+        "group"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CA__LB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CA__LM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CA__QB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CA__QM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__LB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__LM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__Q15",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__QB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__QM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "DeepSeek",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Eurus",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Flux15",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Flux7",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HMR",
+      "sources": [
+        "group"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Intern",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LiLaVe__LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LiLaVe__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LiLaVe__QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LiLaVe__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Mistral",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "OC__Q15",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "OC__QM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "OH__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "QwenPRM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW21__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW21__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW28__LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW28__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW28__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Skywork",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WRF",
+      "sources": [
+        "group"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CA__LM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CA__QB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CA__QM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CL__LM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CL__Q15",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CL__QB",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CL__QM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "DeepSeek",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Eurus",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Flux15",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Flux7",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "FsfairX",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HMR",
+      "sources": [
+        "group"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HS__LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HS__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HS__QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HS__QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Intern",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LiLaVe__LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LiLaVe__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LiLaVe__QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LiLaVe__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Mistral",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "OC__Q15",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "OC__QM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "OH__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "QwenPRM",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW21__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW21__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW28__LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW28__Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW28__QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Skywork",
+      "sources": [
+        "det"
+      ]
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WRF",
+      "sources": [
+        "group"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CA__LB",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / LB",
+      "backbone": "LB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CA__LM",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / LM",
+      "backbone": "LM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CA__QB",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / QB",
+      "backbone": "QB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CA__QM",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__LB",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / LB",
+      "backbone": "LB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__LM",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / LM",
+      "backbone": "LM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__Q15",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__QB",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / QB",
+      "backbone": "QB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "CL__QM",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "DeepSeek",
+      "family": "DeepSeek",
+      "category": "独立奖励模型",
+      "name": "RLHFlow Llama3.1-8B-ORM（DeepSeek 数据）",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "E__LB",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "E__LM",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "E__Q15",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "E__QB",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "E__QM",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Eurus",
+      "family": "Eurus",
+      "category": "独立奖励模型",
+      "name": "Eurus-RM-7B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "FSA384",
+      "family": "FSA384",
+      "category": "容量辅助",
+      "name": "FSA384",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "FSA96",
+      "family": "FSA96",
+      "category": "FSA 协议",
+      "name": "FSA96",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "F__LB",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "F__LM",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "F__Q15",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "F__QB",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "F__QM",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Flux15",
+      "family": "Flux15",
+      "category": "独立奖励模型",
+      "name": "ReasonFlux-PRM-1.5B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Flux7",
+      "family": "Flux7",
+      "category": "独立奖励模型",
+      "name": "ReasonFlux-PRM-7B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "FsfairX",
+      "family": "FsfairX",
+      "category": "独立奖励模型",
+      "name": "FsfairX-LLaMA3-RM-v0.1",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Fusion-CLUE__Q15",
+      "family": "Fusion-CLUE",
+      "category": "项目历史融合",
+      "name": "CLUE+SC（历史项目融合） / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Fusion-CLUE__QM",
+      "family": "Fusion-CLUE",
+      "category": "项目历史融合",
+      "name": "CLUE+SC（历史项目融合） / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Fusion-HSRM__Q15",
+      "family": "Fusion-HSRM",
+      "category": "项目历史融合",
+      "name": "HSRM+SC（历史项目融合） / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Fusion-HSRM__QM",
+      "family": "Fusion-HSRM",
+      "category": "项目历史融合",
+      "name": "HSRM+SC（历史项目融合） / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HMR",
+      "family": "HMR",
+      "category": "组依赖方法",
+      "name": "HMR·原生组选择",
+      "backbone": "NA",
+      "sources": [
+        "group"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__LB",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__LM",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__Q15",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__QB",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "HS__QM",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Intern",
+      "family": "Intern",
+      "category": "独立奖励模型",
+      "name": "InternLM2-1.8B-Reward",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "L",
+      "family": "L",
+      "category": "FSA 协议",
+      "name": "L",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "L4__LB",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "L4__LM",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "L4__QB",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "L4__QM",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LME-Last25__QM",
+      "family": "LME-Last25",
+      "category": "项目历史参照",
+      "name": "LME-Last25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LME-Spread25__QM",
+      "family": "LME-Spread25",
+      "category": "项目历史参照",
+      "name": "LME-Spread25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LMEK1__QM",
+      "family": "LMEK1",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 LME / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LiLaVe__LM",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LiLaVe__Q15",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LiLaVe__QB",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "LiLaVe__QM",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "MC",
+      "family": "MC",
+      "category": "FSA 协议",
+      "name": "MC",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "MSK2__QM",
+      "family": "MSK2",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 K2 / P / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "MS__QM",
+      "family": "MS",
+      "category": "项目历史参照",
+      "name": "FDR 已学习前端 Mean+Std / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Majority",
+      "family": "Majority",
+      "category": "FSA 协议",
+      "name": "多数答案",
+      "backbone": "NA",
+      "sources": [
+        "group"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Mean-Last25__QM",
+      "family": "Mean-Last25",
+      "category": "项目历史参照",
+      "name": "Mean-Last25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Mean-Spread25__QM",
+      "family": "Mean-Spread25",
+      "category": "项目历史参照",
+      "name": "Mean-Spread25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "MeanK1__QM",
+      "family": "MeanK1",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 Mean / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Mean__QM",
+      "family": "Mean",
+      "category": "项目历史参照",
+      "name": "历史 Full-Mean / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Mistral",
+      "family": "Mistral",
+      "category": "独立奖励模型",
+      "name": "RLHFlow Llama3.1-8B-ORM（Mistral 数据）",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "OC__Q15",
+      "family": "OC",
+      "category": "外部读出",
+      "name": "CLUE·WO03/06 原适配 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "OC__QM",
+      "family": "OC",
+      "category": "外部读出",
+      "name": "CLUE·WO03/06 原适配 / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "OH__Q15",
+      "family": "OH",
+      "category": "外部读出",
+      "name": "HSRM·历史匹配实现 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "OH__QM",
+      "family": "OH",
+      "category": "外部读出",
+      "name": "HSRM·历史匹配实现 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "HS__QM",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "P384",
+      "family": "P384",
+      "category": "容量辅助",
+      "name": "P384",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "P96",
+      "family": "P96",
+      "category": "FSA 协议",
+      "name": "P96",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "QwenPRM",
+      "family": "QwenPRM",
+      "category": "独立奖励模型",
+      "name": "Qwen2.5-Math-PRM-7B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "S4__LB",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "S4__LM",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "S4__QB",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "S4__QM",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SG21__LB",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SG21__LM",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SG21__Q15",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SG21__QB",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SG21__QM",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SG28__LB",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SG28__LM",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SG28__QB",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SG28__QM",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW21__Q15",
+      "family": "SW21",
+      "category": "外部读出",
+      "name": "SWIFT/ELHSR·L21 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW21__QM",
+      "family": "SW21",
+      "category": "外部读出",
+      "name": "SWIFT/ELHSR·L21 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW28__LM",
+      "family": "SW28",
+      "category": "外部读出",
+      "name": "SWIFT·L28 Full / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW28__Q15",
+      "family": "SW28",
+      "category": "外部读出",
+      "name": "SWIFT·L28 Full / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "SW28__QM",
+      "family": "SW28",
+      "category": "外部读出",
+      "name": "SWIFT·L28 Full / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "Skywork",
+      "family": "Skywork",
+      "category": "独立奖励模型",
+      "name": "Skywork-Reward-Llama-3.1-8B-v0.2",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "StdK1__QM",
+      "family": "StdK1",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 Std / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "T",
+      "family": "T",
+      "category": "FSA 协议",
+      "name": "T",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-delta_gated_ldsv__Q15",
+      "family": "WO-delta_gated_ldsv",
+      "category": "项目历史参照",
+      "name": "WO-delta_gated_ldsv / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-delta_gated_ldsv__QM",
+      "family": "WO-delta_gated_ldsv",
+      "category": "项目历史参照",
+      "name": "WO-delta_gated_ldsv / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-delta_mlp__Q15",
+      "family": "WO-delta_mlp",
+      "category": "项目历史参照",
+      "name": "WO-delta_mlp / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-delta_mlp__QM",
+      "family": "WO-delta_mlp",
+      "category": "项目历史参照",
+      "name": "WO-delta_mlp / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-hstv__Q15",
+      "family": "WO-hstv",
+      "category": "项目历史参照",
+      "name": "WO-hstv / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-hstv_no_position__Q15",
+      "family": "WO-hstv_no_position",
+      "category": "项目历史参照",
+      "name": "WO-hstv_no_position / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-lda_pbrs__Q15",
+      "family": "WO-lda_pbrs",
+      "category": "项目历史参照",
+      "name": "WO-lda_pbrs / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-lda_pbrs__QM",
+      "family": "WO-lda_pbrs",
+      "category": "项目历史参照",
+      "name": "WO-lda_pbrs / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-ldsv__Q15",
+      "family": "WO-ldsv",
+      "category": "项目历史参照",
+      "name": "WO-ldsv / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-ldsv__QM",
+      "family": "WO-ldsv",
+      "category": "项目历史参照",
+      "name": "WO-ldsv / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-logmeanexp__Q15",
+      "family": "WO-logmeanexp",
+      "category": "项目历史参照",
+      "name": "WO-logmeanexp / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-max_pool__Q15",
+      "family": "WO-max_pool",
+      "category": "项目历史参照",
+      "name": "WO-max_pool / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-orm__Q15",
+      "family": "WO-orm",
+      "category": "项目历史参照",
+      "name": "WO-orm / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-orm__QM",
+      "family": "WO-orm",
+      "category": "项目历史参照",
+      "name": "WO-orm / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-pbrs_head__Q15",
+      "family": "WO-pbrs_head",
+      "category": "项目历史参照",
+      "name": "WO-pbrs_head / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-pbrs_head__QM",
+      "family": "WO-pbrs_head",
+      "category": "项目历史参照",
+      "name": "WO-pbrs_head / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WO-pre_pool_mlp__Q15",
+      "family": "WO-pre_pool_mlp",
+      "category": "项目历史参照",
+      "name": "WO-pre_pool_mlp / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "GSM8K_FIXED",
+      "method_id": "WRF",
+      "family": "WRF",
+      "category": "组依赖方法",
+      "name": "WRF·原生组选择",
+      "backbone": "NA",
+      "sources": [
+        "group"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CA__LB",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / LB",
+      "backbone": "LB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CA__LM",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / LM",
+      "backbone": "LM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CA__QB",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / QB",
+      "backbone": "QB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CA__QM",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__LB",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / LB",
+      "backbone": "LB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__LM",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / LM",
+      "backbone": "LM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__Q15",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__QB",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / QB",
+      "backbone": "QB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "CL__QM",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "DeepSeek",
+      "family": "DeepSeek",
+      "category": "独立奖励模型",
+      "name": "RLHFlow Llama3.1-8B-ORM（DeepSeek 数据）",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "E__LB",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "E__LM",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "E__Q15",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "E__QB",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "E__QM",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Eurus",
+      "family": "Eurus",
+      "category": "独立奖励模型",
+      "name": "Eurus-RM-7B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "FSA384",
+      "family": "FSA384",
+      "category": "容量辅助",
+      "name": "FSA384",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "FSA96",
+      "family": "FSA96",
+      "category": "FSA 协议",
+      "name": "FSA96",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "F__LB",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "F__LM",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "F__Q15",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "F__QB",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "F__QM",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Flux15",
+      "family": "Flux15",
+      "category": "独立奖励模型",
+      "name": "ReasonFlux-PRM-1.5B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Flux7",
+      "family": "Flux7",
+      "category": "独立奖励模型",
+      "name": "ReasonFlux-PRM-7B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Fusion-CLUE__Q15",
+      "family": "Fusion-CLUE",
+      "category": "项目历史融合",
+      "name": "CLUE+SC（历史项目融合） / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Fusion-CLUE__QM",
+      "family": "Fusion-CLUE",
+      "category": "项目历史融合",
+      "name": "CLUE+SC（历史项目融合） / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Fusion-HSRM__Q15",
+      "family": "Fusion-HSRM",
+      "category": "项目历史融合",
+      "name": "HSRM+SC（历史项目融合） / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Fusion-HSRM__QM",
+      "family": "Fusion-HSRM",
+      "category": "项目历史融合",
+      "name": "HSRM+SC（历史项目融合） / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HMR",
+      "family": "HMR",
+      "category": "组依赖方法",
+      "name": "HMR·原生组选择",
+      "backbone": "NA",
+      "sources": [
+        "group"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__LB",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__LM",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__Q15",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__QB",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "HS__QM",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Intern",
+      "family": "Intern",
+      "category": "独立奖励模型",
+      "name": "InternLM2-1.8B-Reward",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "L",
+      "family": "L",
+      "category": "FSA 协议",
+      "name": "L",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "L4__LB",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "L4__LM",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "L4__QB",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "L4__QM",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LME-Last25__QM",
+      "family": "LME-Last25",
+      "category": "项目历史参照",
+      "name": "LME-Last25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LME-Spread25__QM",
+      "family": "LME-Spread25",
+      "category": "项目历史参照",
+      "name": "LME-Spread25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LMEK1__QM",
+      "family": "LMEK1",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 LME / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LiLaVe__LM",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LiLaVe__Q15",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LiLaVe__QB",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "LiLaVe__QM",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "MC",
+      "family": "MC",
+      "category": "FSA 协议",
+      "name": "MC",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "MSK2__QM",
+      "family": "MSK2",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 K2 / P / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "MS__QM",
+      "family": "MS",
+      "category": "项目历史参照",
+      "name": "FDR 已学习前端 Mean+Std / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Majority",
+      "family": "Majority",
+      "category": "FSA 协议",
+      "name": "多数答案",
+      "backbone": "NA",
+      "sources": [
+        "group"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Mean-Last25__QM",
+      "family": "Mean-Last25",
+      "category": "项目历史参照",
+      "name": "Mean-Last25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Mean-Spread25__QM",
+      "family": "Mean-Spread25",
+      "category": "项目历史参照",
+      "name": "Mean-Spread25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "MeanK1__QM",
+      "family": "MeanK1",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 Mean / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Mean__QM",
+      "family": "Mean",
+      "category": "项目历史参照",
+      "name": "历史 Full-Mean / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Mistral",
+      "family": "Mistral",
+      "category": "独立奖励模型",
+      "name": "RLHFlow Llama3.1-8B-ORM（Mistral 数据）",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "OC__Q15",
+      "family": "OC",
+      "category": "外部读出",
+      "name": "CLUE·WO03/06 原适配 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "OC__QM",
+      "family": "OC",
+      "category": "外部读出",
+      "name": "CLUE·WO03/06 原适配 / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "OH__Q15",
+      "family": "OH",
+      "category": "外部读出",
+      "name": "HSRM·历史匹配实现 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "OH__QM",
+      "family": "OH",
+      "category": "外部读出",
+      "name": "HSRM·历史匹配实现 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "HS__QM",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "P384",
+      "family": "P384",
+      "category": "容量辅助",
+      "name": "P384",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "P96",
+      "family": "P96",
+      "category": "FSA 协议",
+      "name": "P96",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "QwenPRM",
+      "family": "QwenPRM",
+      "category": "独立奖励模型",
+      "name": "Qwen2.5-Math-PRM-7B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "S4__LB",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "S4__LM",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "S4__QB",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "S4__QM",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SG21__LB",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SG21__LM",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SG21__Q15",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SG21__QB",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SG21__QM",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SG28__LB",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / LB",
+      "backbone": "LB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SG28__LM",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SG28__QB",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SG28__QM",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW21__Q15",
+      "family": "SW21",
+      "category": "外部读出",
+      "name": "SWIFT/ELHSR·L21 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW21__QM",
+      "family": "SW21",
+      "category": "外部读出",
+      "name": "SWIFT/ELHSR·L21 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW28__LM",
+      "family": "SW28",
+      "category": "外部读出",
+      "name": "SWIFT·L28 Full / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW28__Q15",
+      "family": "SW28",
+      "category": "外部读出",
+      "name": "SWIFT·L28 Full / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "SW28__QM",
+      "family": "SW28",
+      "category": "外部读出",
+      "name": "SWIFT·L28 Full / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "Skywork",
+      "family": "Skywork",
+      "category": "独立奖励模型",
+      "name": "Skywork-Reward-Llama-3.1-8B-v0.2",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "StdK1__QM",
+      "family": "StdK1",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 Std / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "T",
+      "family": "T",
+      "category": "FSA 协议",
+      "name": "T",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-delta_gated_ldsv__Q15",
+      "family": "WO-delta_gated_ldsv",
+      "category": "项目历史参照",
+      "name": "WO-delta_gated_ldsv / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-delta_gated_ldsv__QM",
+      "family": "WO-delta_gated_ldsv",
+      "category": "项目历史参照",
+      "name": "WO-delta_gated_ldsv / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-delta_mlp__Q15",
+      "family": "WO-delta_mlp",
+      "category": "项目历史参照",
+      "name": "WO-delta_mlp / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-delta_mlp__QM",
+      "family": "WO-delta_mlp",
+      "category": "项目历史参照",
+      "name": "WO-delta_mlp / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-hstv__Q15",
+      "family": "WO-hstv",
+      "category": "项目历史参照",
+      "name": "WO-hstv / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-hstv_no_position__Q15",
+      "family": "WO-hstv_no_position",
+      "category": "项目历史参照",
+      "name": "WO-hstv_no_position / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-lda_pbrs__Q15",
+      "family": "WO-lda_pbrs",
+      "category": "项目历史参照",
+      "name": "WO-lda_pbrs / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-lda_pbrs__QM",
+      "family": "WO-lda_pbrs",
+      "category": "项目历史参照",
+      "name": "WO-lda_pbrs / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-ldsv__Q15",
+      "family": "WO-ldsv",
+      "category": "项目历史参照",
+      "name": "WO-ldsv / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-ldsv__QM",
+      "family": "WO-ldsv",
+      "category": "项目历史参照",
+      "name": "WO-ldsv / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-logmeanexp__Q15",
+      "family": "WO-logmeanexp",
+      "category": "项目历史参照",
+      "name": "WO-logmeanexp / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-max_pool__Q15",
+      "family": "WO-max_pool",
+      "category": "项目历史参照",
+      "name": "WO-max_pool / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-orm__Q15",
+      "family": "WO-orm",
+      "category": "项目历史参照",
+      "name": "WO-orm / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-orm__QM",
+      "family": "WO-orm",
+      "category": "项目历史参照",
+      "name": "WO-orm / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-pbrs_head__Q15",
+      "family": "WO-pbrs_head",
+      "category": "项目历史参照",
+      "name": "WO-pbrs_head / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-pbrs_head__QM",
+      "family": "WO-pbrs_head",
+      "category": "项目历史参照",
+      "name": "WO-pbrs_head / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WO-pre_pool_mlp__Q15",
+      "family": "WO-pre_pool_mlp",
+      "category": "项目历史参照",
+      "name": "WO-pre_pool_mlp / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "SVAMP_OOD",
+      "method_id": "WRF",
+      "family": "WRF",
+      "category": "组依赖方法",
+      "name": "WRF·原生组选择",
+      "backbone": "NA",
+      "sources": [
+        "group"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CA__LM",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / LM",
+      "backbone": "LM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CA__QB",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / QB",
+      "backbone": "QB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CA__QM",
+      "family": "CA",
+      "category": "外部读出",
+      "name": "CLUE·全层响应跨度 / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CL__LM",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / LM",
+      "backbone": "LM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CL__Q15",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CL__QB",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / QB",
+      "backbone": "QB",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "CL__QM",
+      "family": "CL",
+      "category": "外部读出",
+      "name": "CLUE·末层响应跨度 / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "DeepSeek",
+      "family": "DeepSeek",
+      "category": "独立奖励模型",
+      "name": "RLHFlow Llama3.1-8B-ORM（DeepSeek 数据）",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "E__LM",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "E__Q15",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "E__QB",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "E__QM",
+      "family": "E",
+      "category": "项目历史参照",
+      "name": "Endpoint / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Eurus",
+      "family": "Eurus",
+      "category": "独立奖励模型",
+      "name": "Eurus-RM-7B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "FSA96",
+      "family": "FSA96",
+      "category": "FSA 协议",
+      "name": "FSA96",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "F__LM",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "F__Q15",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "F__QB",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "F__QM",
+      "family": "F",
+      "category": "项目历史参照",
+      "name": "历史 Full-LME / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Flux15",
+      "family": "Flux15",
+      "category": "独立奖励模型",
+      "name": "ReasonFlux-PRM-1.5B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Flux7",
+      "family": "Flux7",
+      "category": "独立奖励模型",
+      "name": "ReasonFlux-PRM-7B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "FsfairX",
+      "family": "FsfairX",
+      "category": "独立奖励模型",
+      "name": "FsfairX-LLaMA3-RM-v0.1",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Fusion-CLUE__Q15",
+      "family": "Fusion-CLUE",
+      "category": "项目历史融合",
+      "name": "CLUE+SC（历史项目融合） / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Fusion-CLUE__QM",
+      "family": "Fusion-CLUE",
+      "category": "项目历史融合",
+      "name": "CLUE+SC（历史项目融合） / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Fusion-HSRM__Q15",
+      "family": "Fusion-HSRM",
+      "category": "项目历史融合",
+      "name": "HSRM+SC（历史项目融合） / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Fusion-HSRM__QM",
+      "family": "Fusion-HSRM",
+      "category": "项目历史融合",
+      "name": "HSRM+SC（历史项目融合） / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HMR",
+      "family": "HMR",
+      "category": "组依赖方法",
+      "name": "HMR·原生组选择",
+      "backbone": "NA",
+      "sources": [
+        "group"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HS__LM",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HS__Q15",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HS__QB",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "HS__QM",
+      "family": "HS",
+      "category": "外部读出",
+      "name": "HSRM·步骤边界 / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Intern",
+      "family": "Intern",
+      "category": "独立奖励模型",
+      "name": "InternLM2-1.8B-Reward",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "L",
+      "family": "L",
+      "category": "FSA 协议",
+      "name": "L",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "L4__LM",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "L4__QB",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "L4__QM",
+      "family": "L4",
+      "category": "项目历史参照",
+      "name": "Last25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LME-Last25__QM",
+      "family": "LME-Last25",
+      "category": "项目历史参照",
+      "name": "LME-Last25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LME-Spread25__QM",
+      "family": "LME-Spread25",
+      "category": "项目历史参照",
+      "name": "LME-Spread25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LMEK1__QM",
+      "family": "LMEK1",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 LME / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LiLaVe__LM",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LiLaVe__Q15",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LiLaVe__QB",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "LiLaVe__QM",
+      "family": "LiLaVe",
+      "category": "外部读出",
+      "name": "LiLaVe·论文重实现 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "MC",
+      "family": "MC",
+      "category": "FSA 协议",
+      "name": "MC",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "MSK2__QM",
+      "family": "MSK2",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 K2 / P / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "MS__QM",
+      "family": "MS",
+      "category": "项目历史参照",
+      "name": "FDR 已学习前端 Mean+Std / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Majority",
+      "family": "Majority",
+      "category": "FSA 协议",
+      "name": "多数答案",
+      "backbone": "NA",
+      "sources": [
+        "group"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Mean-Last25__QM",
+      "family": "Mean-Last25",
+      "category": "项目历史参照",
+      "name": "Mean-Last25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Mean-Spread25__QM",
+      "family": "Mean-Spread25",
+      "category": "项目历史参照",
+      "name": "Mean-Spread25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "MeanK1__QM",
+      "family": "MeanK1",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 Mean / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Mean__QM",
+      "family": "Mean",
+      "category": "项目历史参照",
+      "name": "历史 Full-Mean / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Mistral",
+      "family": "Mistral",
+      "category": "独立奖励模型",
+      "name": "RLHFlow Llama3.1-8B-ORM（Mistral 数据）",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "OC__Q15",
+      "family": "OC",
+      "category": "外部读出",
+      "name": "CLUE·WO03/06 原适配 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "OC__QM",
+      "family": "OC",
+      "category": "外部读出",
+      "name": "CLUE·WO03/06 原适配 / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "OH__Q15",
+      "family": "OH",
+      "category": "外部读出",
+      "name": "HSRM·历史匹配实现 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "OH__QM",
+      "family": "OH",
+      "category": "外部读出",
+      "name": "HSRM·历史匹配实现 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "HS__QM",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "P96",
+      "family": "P96",
+      "category": "FSA 协议",
+      "name": "P96",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "QwenPRM",
+      "family": "QwenPRM",
+      "category": "独立奖励模型",
+      "name": "Qwen2.5-Math-PRM-7B",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "S4__LM",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "S4__QB",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "S4__QM",
+      "family": "S4",
+      "category": "项目历史参照",
+      "name": "Spread25 / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SG21__LM",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SG21__Q15",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SG21__QB",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SG21__QM",
+      "family": "SG21",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·原生 L21 / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SG28__LM",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SG28__QB",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / QB",
+      "backbone": "QB",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SG28__QM",
+      "family": "SG28",
+      "category": "项目历史参照",
+      "name": "SG-LDSV·同层 L28 / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW21__Q15",
+      "family": "SW21",
+      "category": "外部读出",
+      "name": "SWIFT/ELHSR·L21 / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW21__QM",
+      "family": "SW21",
+      "category": "外部读出",
+      "name": "SWIFT/ELHSR·L21 / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW28__LM",
+      "family": "SW28",
+      "category": "外部读出",
+      "name": "SWIFT·L28 Full / LM",
+      "backbone": "LM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW28__Q15",
+      "family": "SW28",
+      "category": "外部读出",
+      "name": "SWIFT·L28 Full / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "SW28__QM",
+      "family": "SW28",
+      "category": "外部读出",
+      "name": "SWIFT·L28 Full / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "Skywork",
+      "family": "Skywork",
+      "category": "独立奖励模型",
+      "name": "Skywork-Reward-Llama-3.1-8B-v0.2",
+      "backbone": "NA",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": true
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "StdK1__QM",
+      "family": "StdK1",
+      "category": "项目历史参照",
+      "name": "P08 已学习前端 Std / QM",
+      "backbone": "QM",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "T",
+      "family": "T",
+      "category": "FSA 协议",
+      "name": "T",
+      "backbone": "NA",
+      "sources": [
+        "42",
+        "123",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-delta_gated_ldsv__Q15",
+      "family": "WO-delta_gated_ldsv",
+      "category": "项目历史参照",
+      "name": "WO-delta_gated_ldsv / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-delta_gated_ldsv__QM",
+      "family": "WO-delta_gated_ldsv",
+      "category": "项目历史参照",
+      "name": "WO-delta_gated_ldsv / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-delta_mlp__Q15",
+      "family": "WO-delta_mlp",
+      "category": "项目历史参照",
+      "name": "WO-delta_mlp / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-delta_mlp__QM",
+      "family": "WO-delta_mlp",
+      "category": "项目历史参照",
+      "name": "WO-delta_mlp / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-hstv__Q15",
+      "family": "WO-hstv",
+      "category": "项目历史参照",
+      "name": "WO-hstv / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-hstv_no_position__Q15",
+      "family": "WO-hstv_no_position",
+      "category": "项目历史参照",
+      "name": "WO-hstv_no_position / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-lda_pbrs__Q15",
+      "family": "WO-lda_pbrs",
+      "category": "项目历史参照",
+      "name": "WO-lda_pbrs / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-lda_pbrs__QM",
+      "family": "WO-lda_pbrs",
+      "category": "项目历史参照",
+      "name": "WO-lda_pbrs / QM",
+      "backbone": "QM",
+      "sources": [
+        "det"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-ldsv__Q15",
+      "family": "WO-ldsv",
+      "category": "项目历史参照",
+      "name": "WO-ldsv / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-ldsv__QM",
+      "family": "WO-ldsv",
+      "category": "项目历史参照",
+      "name": "WO-ldsv / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-logmeanexp__Q15",
+      "family": "WO-logmeanexp",
+      "category": "项目历史参照",
+      "name": "WO-logmeanexp / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-max_pool__Q15",
+      "family": "WO-max_pool",
+      "category": "项目历史参照",
+      "name": "WO-max_pool / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-orm__Q15",
+      "family": "WO-orm",
+      "category": "项目历史参照",
+      "name": "WO-orm / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-orm__QM",
+      "family": "WO-orm",
+      "category": "项目历史参照",
+      "name": "WO-orm / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-pbrs_head__Q15",
+      "family": "WO-pbrs_head",
+      "category": "项目历史参照",
+      "name": "WO-pbrs_head / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-pbrs_head__QM",
+      "family": "WO-pbrs_head",
+      "category": "项目历史参照",
+      "name": "WO-pbrs_head / QM",
+      "backbone": "QM",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WO-pre_pool_mlp__Q15",
+      "family": "WO-pre_pool_mlp",
+      "category": "项目历史参照",
+      "name": "WO-pre_pool_mlp / Q15",
+      "backbone": "Q15",
+      "sources": [
+        "123",
+        "42",
+        "456"
+      ],
+      "alias": "",
+      "primary": false
+    },
+    {
+      "pool": "MATH_FIXED",
+      "method_id": "WRF",
+      "family": "WRF",
+      "category": "组依赖方法",
+      "name": "WRF·原生组选择",
+      "backbone": "NA",
+      "sources": [
+        "group"
+      ],
+      "alias": "",
+      "primary": true
+    }
+  ],
+  "locks": {
+    "ANCHORS.csv": "2a9adf43d7604dcd152cea28979db6547217f7f245f6d0963cad1ca8303422a5",
+    "BINDINGS/GSM8K_FIXED.npz": "4ddc3140aad3f844467752ebd7df8bce07281fa0142f38023199d21814a62f7a",
+    "BINDINGS/MATH_FIXED.npz": "8fd3a19d6c4ade9991fe798acd1489b5b34c071a76f83651275f260373c47b50",
+    "BINDINGS/SVAMP_OOD.npz": "0885d06ace99312ba819bc8b69c2741bc95c80c2b5433ffc9044bade176ecb61",
+    "FROZEN_SCORES/GSM8K_FIXED.npz": "666b6580cad1db42d0e1c0124885b5452eb164a0bb02ea840a4096de6e705e07",
+    "FROZEN_SCORES/MATH_FIXED.npz": "a6afd5b7067458512f4c7887b7e3ad13005200be1930b8c21d062bb717a530c4",
+    "FROZEN_SCORES/SVAMP_OOD.npz": "9eb44a496227f4b38d58aadc2f62abef01f0c13d63289218725ac2e6e78eaaf8",
+    "FUSIONS_Q/GSM8K_FIXED.npz": "9132642f771c992064e34d602a309d9ca7ff3b9694b7e4307efc58b4ed6565ea",
+    "FUSIONS_Q/MATH_FIXED.npz": "4cac4d5c6c5551a0e028cbd4c90d4b3b6b6a08772f5c3606c42785cdc199ad66",
+    "FUSIONS_Q/SVAMP_OOD.npz": "919cb8cf6b595f27841989970a06b313d488fd7384d796915062b4640910a85d",
+    "G0_ASSETS.json": "098c236de84267d3b5ec9013e7ee4e2be673b6380e9b6060234bf8bdfe610c71",
+    "INVENTORY.csv": "5de9f4f4a3a13bf11eac12166658fe1896c76341976a54450f797a1b19dabb0b",
+    "NATIVE/GSM8K_FIXED.npz": "e9ce6a2808bc435e0908eee28bee11816845768a361675409a50f8b797595dc5",
+    "NATIVE/MATH_FIXED.npz": "6333a5e08c0a23780763789adefc25903d74545a15bf01ac1718dca697f8ff23",
+    "NATIVE/SVAMP_OOD.npz": "6037f105e0da6d838a3ccaf6555b229f1cb88af95f74e554c6bf821d6a566e33",
+    "SUPPLEMENT_RECEIPTS.json": "57e2df9134eba78f25ca66aac3ceff1e7c6533785bc180d5064764a1be92ca23",
+    "TASK_v71.md": "42038939918be5c3aebd75b751db9e968161ecbddc435814e0306039a12bcf89",
+    "assets71.py": "8191258d14cc2a7b42c083559bfba3e42e83ab758d9a24ecd94d363d6bff31f0",
+    "evaluate71.py": "5ab10024291e25769028265a77566ab7186a5c53b3e0060521c4e8b453c288ac",
+    "extcore.py": "d931c808667036df7a5c56250aaee0deff4069c923f37f8664090a1187e03293",
+    "freeze71.py": "af3f7a713decb823285adeec9d14e8510c24fe99896577f314893be4b2ec7db9",
+    "independent71.py": "570cf1156256e8bab6ed9451a395d24ec59a31843d84e87a52ae17a1f0bc9d60",
+    "run71.py": "4cd27e47d2ccc8f8f1b3c226f9b423830acb763caf0110ab777c8c67b03e27af",
+    "supplement71.py": "6af4d02007f539a42c15f8985bc831b9cabe799d8568e99021834dffe117be53",
+    "verify_ext.py": "0f5463e4b93e8eda52ab39413152e20990d40baa86ccf59f925785ca44c14976"
+  },
+  "correction": "two-sided Bonferroni percentiles .025/m and 1-.025/m, 10000 original-question draws",
+  "primary": "FSA96 minus every A external condition, including group-dependent methods on verified native K=8; deduplicate archived copies only; all other backbones and complete variants included.",
+  "seed": {
+    "GSM8K_FIXED": 102025,
+    "SVAMP_OOD": 202025,
+    "MATH_FIXED": 302025
+  },
+  "scope": "Both original CI families and CAP remain independent. SG-LDSV is shown as a previously published project method."
+}

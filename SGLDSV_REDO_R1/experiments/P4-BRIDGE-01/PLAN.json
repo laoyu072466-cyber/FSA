@@ -1,0 +1,49 @@
+{
+  "method": "64→96→ReLU→1; μ preserved; F calibration; P/FSA; no fit",
+  "time": "2026-11-30T20:40:41+08:00",
+  "primary": [
+    "Z1 GSM H0-FSA minus F-FSA",
+    "Z2 SVAMP H0-FSA minus F-FSA",
+    "Z3 MATH H0-FSA minus F-FSA",
+    "Z4 SVAMP H0-FSA minus H0-P",
+    "Z5 SVAMP (H0-FSA minus H0-P) minus (F-FSA minus F-P)"
+  ],
+  "thresholds": [
+    "lower > -1 pp",
+    "lower > -1 pp",
+    "lower > -1 pp",
+    "lower > +1 pp",
+    "both endpoints within closed [-1,+1] pp"
+  ],
+  "alpha": 0.025,
+  "percentiles": [
+    0.0025,
+    0.9975
+  ],
+  "reps": 10000,
+  "seeds": {
+    "GSM8K_FIXED": 102025,
+    "SVAMP_OOD": 202025,
+    "MATH_FIXED": 302025
+  },
+  "aux": "per-question paired .025/.975, simultaneous only for five main contrasts",
+  "radius": "min of spectral norm and sum of absolute hidden directional contributions; primary box at FP64 normalized original summaries; separately validate FP64 on rounded inputs and actual parent FP32",
+  "top_rule": "highest ceil(.2*N); exact R9 risk ranking integer units 1/(3*50*840), Dbar candidate-mean of mean(D/c^2); exact ties sorted ascending numeric original ID",
+  "capture": "mean over all questions of abs movement times frozen list indicator divided by all-question mean; sum six means before overall division; conditional selected mean also reported",
+  "saturation": "report modal/tied-at-cut fraction, number of distinct R, raw maximum share, equality to full mixed-group width; no scientific credit from arbitrary ID ties or universal full-mixed saturation",
+  "representative": "FP32 top and strongest opposite label; ties: smallest actual candidate ID for path diagnostics only; pure groups excluded from cross-label margins; all ties retained for official outcomes",
+  "U": "original FP64 scores from ideal summary; strict uniform ranking only on untied questions; fixed groups with a unique leader, pure groups exact; tied mixed R9 groups use conservative [0,1]. Paired widths on common support.",
+  "resource": {
+    "numeric_limit_seconds": 1800,
+    "additional_disk_limit_bytes": 1073741824,
+    "forecast_numeric_s": 1050,
+    "forecast_directory_and_temporary_bytes": 671088640,
+    "free_disk_bytes": 205423968256,
+    "processes": 1,
+    "threads_each": 1,
+    "fp32_H0_scores": 216240,
+    "fp32_F_scores": 216240,
+    "original_R9_group_observations": 709500,
+    "estimate_scope": "一次 CPU 读出、数值和独立复算并顺序执行，输入大压缩档按字段读取；输出保留逐候选、逐组诊断，无逐对大矩阵。"
+  }
+}

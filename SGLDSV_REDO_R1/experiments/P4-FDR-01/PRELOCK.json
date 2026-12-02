@@ -1,0 +1,133 @@
+{
+  "task": "P4-FDR-01 v46",
+  "approval": "用户已批准附件 v46 六臂一次性执行",
+  "attachment_sha256": "9251a11b759aa4f76a2cae2f084ddfc2f18d92149cfebd9038b714aa95612a10",
+  "parent_seals": {
+    "P4-MECH-08": "800a09d99d6ee62eaab5d5526ea8b46743ef34ab9314fc0a7837df6882343213",
+    "P4-MECH-08-R": "92489bda376f0a90c2c222aea3f079471534aa5f134faff86a4316d9dfe58ba3",
+    "P4-MECH-08-C": "7b351d1d7a91d7ca41796762f5e85c3f2cecf82b40b72ba255fd578d57e56eb4"
+  },
+  "original_modules": {
+    "p408_io.py": "da566b043c405fef64082a178815e82b3d9afc3631d374a45070b9c804158237",
+    "p408_fit.py": "775e33c755d6c2b03548701340ac8a8a3020cd667c2eca1369dd9e107bc0e12e",
+    "p408_score.py": "70e2e0ba91469e0ef2fb45e77172e141ad7691bf8728fd11d4d436b50d98785a",
+    "p408_verify.py": "c5d4c1af5f8692917322cd833b0c888a03cd582785e0ee6ff05c1ba8d531e680",
+    "p408_extract.py": "9a945d5af80e3fe033a9e0ed3b2fbee67c8348176eab077b17940d11dddd7699",
+    "p408_assets.py": "8406fc26f1d73d194d01bd5e2b7ef097ab0282c0dd4fe22d6f645e8605106e7b"
+  },
+  "inherited_code": {
+    "P4-MECH-01/p4_core.py": "68f2cf7f85d12ff1eb237617f1ec1d941031902b34fa12db28f677fb4b13d238",
+    "P4-MECH-03/REPLAY/auc57.so": "e4f862f9734f5a0c7bf24e768faebe3848accb410db5ab71a342160c6c271af5",
+    "P4-MECH-08-C/gate_c.py": "b4cd167ba8024f3786a4799156625c8283a2ded5de99f9b9762be3350d9eb86b",
+    "P4-MECH-08-C/common_c.py": "a0d78e4afe428201d5ece555901146ddda88a999efddf105f90a1789a9c196b8"
+  },
+  "backbone": {
+    "repo": "Qwen/Qwen2.5-Math-7B",
+    "revision": "b101308fe89651ea5ce025f25317fea6fc07e96e",
+    "block": 28,
+    "hook_index": 27,
+    "width": 3584
+  },
+  "extraction": "Task25 Full MS LEARNED; 28th block output before final RMSNorm; hypothesis validation on frozen candidate summaries only",
+  "arms": {
+    "F": [
+      "mu",
+      "p"
+    ],
+    "E": [
+      "mu",
+      "S0"
+    ],
+    "A": [
+      "a",
+      "p"
+    ],
+    "M": [
+      "mu",
+      "zero"
+    ],
+    "MS": [
+      "mu",
+      "S"
+    ],
+    "ML": [
+      "mu",
+      "L"
+    ]
+  },
+  "fit": {
+    "heads": 36,
+    "target_streams": 54,
+    "dims": [
+      64,
+      96,
+      1
+    ],
+    "activation": "ReLU",
+    "params": 6337,
+    "domains": [
+      "gsm8k",
+      "math"
+    ],
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "init": "Protocol chooses the common historical Task25 MS epoch0 rho for ALL cells. Inventory found all six. On mismatch stop; never mix initializations.",
+    "adamw_lr": 0.001,
+    "weight_decay": 0.0001,
+    "objective": "mean softplus(-(s_pos-s_neg))",
+    "batch_pairs": 32,
+    "clip": 1,
+    "epochs": 5,
+    "patience": 2,
+    "select": "earliest highest strictly ranked DEV Pair-Macro among trained epochs",
+    "normalization": "FP64 candidate-uniform TRAIN mean and population std; denominator 1 when std < 1e-6; then FP32",
+    "order": "five archived pair order hashes per domain"
+  },
+  "bootstrap": {
+    "repetitions": 10000,
+    "unit": "original question; shared weights for seeds and arms",
+    "pcg64": {
+      "GSM8K_FIXED": 102025,
+      "SVAMP_OOD": 202025,
+      "MATH_FIXED": 302025
+    },
+    "primary": "F-E,F-A,F-M,F-MS,F-ML x 3 fixed pools; unique m=15 family, Bonferroni [.025/15,1-.025/15]",
+    "auxiliary": "tie-expected Best on fixed R9 and pooled half-tie AUROC; nominal percentile 95% intervals",
+    "seed_average": "equal after seedwise metrics",
+    "noninferior": "lo > -1pp",
+    "practical_loss": "hi < -1pp",
+    "approx_equivalence": "lo >= -1pp and hi <= 1pp",
+    "practical_advantage": "lo > 1pp"
+  },
+  "precision": {
+    "atol": 1e-10,
+    "rtol": 1e-10,
+    "p0": "a=0 storage",
+    "p1": "S0=0,L0=a",
+    "near_zero_a_for_audit_only": "0 < a <= 1e-7",
+    "cast": "no clipping, post-standardization float32",
+    "inverse": "real positive support, domain violations counted; separate exact endpoints"
+  },
+  "predictions": [
+    "not all three F-E lower bounds > +1 pp",
+    "SVAMP F-MS point < 0"
+  ],
+  "adoption": "F-MS/ML: six NI and at least one practical advantage, and F-A all three NI with no practical loss; flags can overlap, unrounded",
+  "budget": {
+    "cpu_cores": 0.5,
+    "memory_bytes": 2147483648,
+    "wall_seconds": 1200,
+    "new_output_bytes": 1073741824,
+    "device": "CPU",
+    "workers": 1,
+    "gpu": 0,
+    "raw_state_reads": 0,
+    "backbone_forward": 0,
+    "front_train": 0,
+    "new_candidates": 0,
+    "stop_on_failed_gate_or_cap": true
+  }
+}

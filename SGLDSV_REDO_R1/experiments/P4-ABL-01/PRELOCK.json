@@ -1,0 +1,75 @@
+{
+  "time": "2026-11-30T20:57:54+08:00",
+  "primary": [
+    [
+      "GSM8K_FIXED",
+      "K8-K4"
+    ],
+    [
+      "GSM8K_FIXED",
+      "K8-KAll"
+    ],
+    [
+      "GSM8K_FIXED",
+      "K8-AllPos"
+    ],
+    [
+      "SVAMP_OOD",
+      "K8-K4"
+    ],
+    [
+      "SVAMP_OOD",
+      "K8-KAll"
+    ],
+    [
+      "SVAMP_OOD",
+      "K8-AllPos"
+    ],
+    [
+      "MATH_FIXED",
+      "K8-K4"
+    ],
+    [
+      "MATH_FIXED",
+      "K8-KAll"
+    ],
+    [
+      "MATH_FIXED",
+      "K8-AllPos"
+    ]
+  ],
+  "reps": 10000,
+  "seed": {
+    "GSM8K_FIXED": 102025,
+    "SVAMP_OOD": 202025,
+    "MATH_FIXED": 302025
+  },
+  "m": 9,
+  "targets": "official ordered R9",
+  "train": "original 20 epochs; earliest R9 best; batches of 8; final batch divided by 8",
+  "arms": [
+    "K2",
+    "K4",
+    "K8",
+    "KAll",
+    "AllPos",
+    "MC"
+  ],
+  "additional_fit_count": 18,
+  "updates": 70380,
+  "budget_scopes": [
+    "all",
+    "n16",
+    "MATH n>=8"
+  ],
+  "authorization": "两份 v85 任务书转交，负责人要求一起执行。范围为本次18次尾部拟合。",
+  "forecast_numeric_s": 1050,
+  "forecast_new_bytes": 471859200,
+  "cpu_quota": "2500000 100000",
+  "ram": "96636764160",
+  "free": 205256531968,
+  "training_workers": 3,
+  "threads_each": 1,
+  "limit_s": 1800,
+  "limit_bytes": 1073741824
+}

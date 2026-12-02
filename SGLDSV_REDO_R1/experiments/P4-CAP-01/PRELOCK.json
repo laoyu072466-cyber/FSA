@@ -1,0 +1,50 @@
+{
+  "task": "5f348141ea7f6499b51a8f86d97eee4af7983bf1b61a5e0e14a9c9ec2e3eb7c0",
+  "at": "2026-11-30T18:17:52+08:00",
+  "new_fits": 6,
+  "sources": [
+    42,
+    123,
+    456
+  ],
+  "wide": 384,
+  "matched_parameters": [
+    6337,
+    25345
+  ],
+  "new_updates": 25560,
+  "budget": {
+    "seconds": 1800,
+    "additional_bytes": 1073741824,
+    "parallel_single_threaded_training_workers": 3
+  },
+  "primary_family": [
+    "G_P",
+    "G_F",
+    "Delta_384",
+    "J"
+  ],
+  "pools": [
+    "GSM8K_FIXED",
+    "SVAMP_OOD"
+  ],
+  "percentiles": [
+    0.003125,
+    0.996875
+  ],
+  "per_pool_reps": 10000,
+  "bootstrap_seeds": [
+    102025,
+    202025
+  ],
+  "practical_pp": 1.0,
+  "equivalence": [
+    -1,
+    1
+  ],
+  "retention": "lo > -1",
+  "strong": "same pool G_P_lo > 1 and J_hi < 0",
+  "weak_prediction": "SVAMP G_P positive and J negative if capacity competition; no GSM direction",
+  "training": "20 original question orders, 8 questions; last 5 divide by 8; AdamW lr=.001 wd=.0001 eps=1e-8 betas=.9,.999 clip=1. First best trained DEV epoch.",
+  "secondary": "Full 240 epoch TRAIN/DEV L2,L8 after fitting, plus selected and last diagnostics; TRAIN Best uses uniform min(8,n), DEV uses official R9. A: official nested K; B: exact all-subsets. Pointwise auxiliary intervals only."
+}
