@@ -6,7 +6,8 @@ FSA 训练一个评分器，从同一道题的多条候选解答中选出答案�
 
 | 数据集 | 源码目录 | 主要入口 |
 | --- | --- | --- |
-| GSM8K 训练，GSM8K 与 SVAMP 评估 | [fsa/gsm8k_svamp](fsa/gsm8k_svamp) | `criteria.py` 定义损失，`train.py` 拟合，`evaluate.py` 评估 |
+| GSM8K 训练、验证与评估 | [fsa/gsm8k_svamp](fsa/gsm8k_svamp) | `criteria.py` 定义损失，`train.py` 拟合，`evaluate.py` 评估 |
+| SVAMP 域外评估 | [fsa/svamp](fsa/svamp) | 用 GSM8K 上选定的评分头给 `SVAMP_OOD` 候选打分，按题计算 Best@8 |
 | MATH 训练与评估 | [fsa/math](fsa/math) | `run.py` 调度训练与评估，`verify_five.py` 复核五项主要比较 |
 
 ## 对照与扩展实验

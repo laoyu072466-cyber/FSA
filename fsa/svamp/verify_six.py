@@ -1,0 +1,1 @@
+../gsm8k_svamp/verify_six.py
